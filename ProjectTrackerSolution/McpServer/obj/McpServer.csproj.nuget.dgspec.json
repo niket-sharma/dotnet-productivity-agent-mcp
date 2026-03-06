@@ -1,0 +1,76 @@
+{
+  "format": 1,
+  "restore": {
+    "/home/niket/ai/dotnet-productivity-agent-mcp/ProjectTrackerSolution/McpServer/McpServer.csproj": {}
+  },
+  "projects": {
+    "/home/niket/ai/dotnet-productivity-agent-mcp/ProjectTrackerSolution/McpServer/McpServer.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/niket/ai/dotnet-productivity-agent-mcp/ProjectTrackerSolution/McpServer/McpServer.csproj",
+        "projectName": "McpServer",
+        "projectPath": "/home/niket/ai/dotnet-productivity-agent-mcp/ProjectTrackerSolution/McpServer/McpServer.csproj",
+        "packagesPath": "/home/niket/.nuget/packages/",
+        "outputPath": "/home/niket/ai/dotnet-productivity-agent-mcp/ProjectTrackerSolution/McpServer/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/niket/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.Extensions.Hosting": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "ModelContextProtocol": {
+              "target": "Package",
+              "version": "[1.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/home/niket/.dotnet/sdk/8.0.418/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
